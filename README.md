@@ -1,8 +1,8 @@
-# 🚀 Multithreaded TCP Server with Concurrent Client Handling
+#  Multithreaded TCP Server with Concurrent Client Handling
 
 A high-performance multithreaded TCP server built in **Java** using the **Java Socket API**. The server leverages a fixed-size thread pool to handle multiple client connections concurrently, improving scalability and reducing request latency compared to a traditional single-threaded server.
 
-## ✨ Features
+##  Features
 
 - ✅ Handles **100+ concurrent client connections**
 - ✅ Uses **Java Socket API** for TCP communication
@@ -15,7 +15,7 @@ A high-performance multithreaded TCP server built in **Java** using the **Java S
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Java
 - Java Socket API
@@ -26,7 +26,7 @@ A high-performance multithreaded TCP server built in **Java** using the **Java S
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 src/
@@ -38,7 +38,7 @@ src/
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 
 1. The server starts and listens 
 2. Whenever a client connects:
@@ -50,7 +50,7 @@ src/
 
 ---
 
-## 🧵 Thread Pool Architecture
+##  Thread Pool Architecture
 
 ```
                 +-------------------+
@@ -85,7 +85,7 @@ src/
 
 ---
 
-## 📚 Concepts Demonst
+##  Concepts Demonst
 
 - TCP/IP Networking
 - Java Sockets
